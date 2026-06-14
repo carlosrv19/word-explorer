@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Word Explorer</h1>
+    <p class="subtitle">Paste or type any text — see what words you use most.</p>
+  </header>
+
+  <main>
+    <section class="input-area">
+      <textarea
+        id="text-input"
+        placeholder="Paste a paragraph, a poem, a recipe — anything!"
+        rows="6"
+      ></textarea>
+      <div class="controls">
+        <button id="analyze-btn">Analyze</button>
+        <button id="clear-btn" class="secondary">Clear</button>
+        <label for="top-n">Show top
+          <select id="top-n">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+          </select>
+          words
+        </label>
+      </div>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <h2>Results <span id="word-count-badge"></span></h2>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="tips">
+      <h2>Try these samples</h2>
+      <div class="sample-buttons">
+        <button class="sample" data-sample="gettysburg">Gettysburg Address</button>
+        <button class="sample" data-sample="hamlet">Hamlet soliloquy</button>
+        <button class="sample" data-sample="moon">Moon landing speech</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with plain HTML, CSS &amp; JS · Hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
